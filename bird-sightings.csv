@@ -1,0 +1,251 @@
+park,season,count
+Bandhavgarh,Fall,1
+Bandhavgarh,Summer,12
+Bandhavgarh,Spring,19
+Bandhavgarh,Summer,11
+Bandhavgarh,Summer,11
+Bandhavgarh,Spring,5
+Bandhavgarh,Spring,7
+Bandhavgarh,Winter,2
+Bandhavgarh,Summer,14
+Bandhavgarh,Summer,7
+Bandhavgarh,Spring,12
+Bandhavgarh,Spring,
+Bandhavgarh,Summer,7
+Bandhavgarh,Fall,8
+Bandhavgarh,Fall,6
+Bandhavgarh,Summer,16
+Bandhavgarh,Spring,6
+Bandhavgarh,Spring,12
+Bandhavgarh,Summer,10
+Bandhavgarh,Fall,20
+Bandhavgarh,Fall,16
+Bandhavgarh,Summer,2
+Bandhavgarh,Spring,8
+Bandhavgarh,Fall,1
+Bandhavgarh,Summer,4
+Gugamal,Spring,5
+Gugamal,Summer,22
+Gugamal,Spring,9
+Gugamal,Fall,15
+Gugamal,Summer,30
+Gugamal,Winter,3
+Gugamal,Fall,5
+Gugamal,Fall,14
+Gugamal,Spring,13
+Gugamal,Winter,0
+Gugamal,Fall,14
+Gugamal,Spring,22
+Gugamal,Summer,
+Gugamal,Fall,7
+Gugamal,Winter,7
+Gugamal,Fall,
+Gugamal,Fall,24
+Gugamal,Summer,3
+Gugamal,Summer,5
+Gugamal,Spring,3
+Gugamal,Spring,15
+Gugamal,Winter,
+Gugamal,Fall,11
+Gugamal,Summer,9
+Gugamal,Spring,7
+Kuno,Spring,10
+Kuno,Fall,20
+Kuno,Spring,23
+Kuno,Fall,5
+Kuno,Summer,11
+Kuno,Spring,10
+Kuno,Winter,4
+Kuno,Winter,6
+Kuno,Winter,3
+Kuno,Spring,23
+Kuno,Summer,17
+Kuno,Summer,30
+Kuno,Fall,11
+Kuno,Fall,
+Kuno,Fall,36
+Kuno,Spring,35
+Kuno,Summer,22
+Kuno,Summer,
+Kuno,Summer,19
+Kuno,Winter,7
+Kuno,Spring,7
+Kuno,Summer,9
+Kuno,Fall,22
+Kuno,Fall,31
+Kuno,Summer,9
+Madhav,Spring,18
+Madhav,Spring,26
+Madhav,Fall,59
+Madhav,Spring,8
+Madhav,Winter,1
+Madhav,Fall,7
+Madhav,Summer,9
+Madhav,Winter,10
+Madhav,Fall,
+Madhav,Summer,8
+Madhav,Summer,59
+Madhav,Summer,18
+Madhav,Winter,3
+Madhav,Winter,2
+Madhav,Spring,
+Madhav,Spring,9
+Madhav,Winter,11
+Madhav,Fall,12
+Madhav,Fall,
+Madhav,Summer,26
+Madhav,Fall,
+Madhav,Winter,6
+Madhav,Spring,7
+Madhav,Winter,7
+Madhav,Winter,11
+Panna,Fall,2
+Panna,Winter,32
+Panna,Winter,10
+Panna,Fall,15
+Panna,Fall,15
+Panna,Spring,17
+Panna,Winter,2
+Panna,Fall,10
+Panna,Winter,5
+Panna,Spring,57
+Panna,Fall,17
+Panna,Fall,33
+Panna,Summer,15
+Panna,Summer,19
+Panna,Winter,2
+Panna,Fall,24
+Panna,Spring,23
+Panna,Fall,12
+Panna,Winter,
+Panna,Spring,23
+Panna,Winter,9
+Panna,Summer,17
+Panna,Summer,49
+Panna,Spring,18
+Panna,Spring,47
+Pench,Summer,34
+Pench,Summer,18
+Pench,Summer,56
+Pench,Summer,21
+Pench,Summer,12
+Pench,Fall,22
+Pench,Fall,70
+Pench,Fall,83
+Pench,Winter,
+Pench,Fall,42
+Pench,Spring,63
+Pench,Spring,13
+Pench,Spring,
+Pench,Fall,8
+Pench,Spring,39
+Pench,Fall,16
+Pench,Winter,7
+Pench,Winter,32
+Pench,Winter,11
+Pench,Summer,19
+Pench,Spring,17
+Pench,Fall,35
+Pench,Fall,15
+Pench,Summer,8
+Pench,Summer,38
+Sanjay,Summer,15
+Sanjay,Spring,32
+Sanjay,Spring,12
+Sanjay,Summer,13
+Sanjay,Fall,10
+Sanjay,Spring,23
+Sanjay,Summer,31
+Sanjay,Spring,9
+Sanjay,Spring,26
+Sanjay,Fall,14
+Sanjay,Fall,49
+Sanjay,Winter,4
+Sanjay,Fall,26
+Sanjay,Fall,39
+Sanjay,Fall,18
+Sanjay,Summer,15
+Sanjay,Fall,0
+Sanjay,Fall,8
+Sanjay,Fall,
+Sanjay,Summer,17
+Sanjay,Spring,21
+Sanjay,Summer,53
+Sanjay,Summer,32
+Sanjay,Fall,33
+Sanjay,Winter,4
+Satpura,Fall,32
+Satpura,Summer,21
+Satpura,Summer,25
+Satpura,Summer,11
+Satpura,Winter,9
+Satpura,Winter,2
+Satpura,Summer,16
+Satpura,Spring,29
+Satpura,Summer,23
+Satpura,Summer,21
+Satpura,Fall,14
+Satpura,Spring,
+Satpura,Summer,8
+Satpura,Fall,32
+Satpura,Fall,18
+Satpura,Summer,5
+Satpura,Winter,6
+Satpura,Winter,11
+Satpura,Summer,8
+Satpura,Winter,
+Satpura,Fall,59
+Satpura,Spring,40
+Satpura,Summer,37
+Satpura,Spring,0
+Satpura,Spring,4
+Van Vihar,Spring,10
+Van Vihar,Spring,33
+Van Vihar,Spring,13
+Van Vihar,Spring,
+Van Vihar,Fall,7
+Van Vihar,Winter,3
+Van Vihar,Spring,10
+Van Vihar,Summer,1
+Van Vihar,Spring,11
+Van Vihar,Winter,6
+Van Vihar,Spring,8
+Van Vihar,Spring,5
+Van Vihar,Winter,2
+Van Vihar,Summer,21
+Van Vihar,Spring,20
+Van Vihar,Spring,8
+Van Vihar,Spring,21
+Van Vihar,Spring,17
+Van Vihar,Fall,4
+Van Vihar,Winter,2
+Van Vihar,Winter,5
+Van Vihar,Winter,7
+Van Vihar,Summer,11
+Van Vihar,Spring,28
+Van Vihar,Summer,7
+Chandoli,Fall,4
+Chandoli,Fall,5
+Chandoli,Summer,5
+Chandoli,Summer,
+Chandoli,Spring,9
+Chandoli,Winter,2
+Chandoli,Winter,1
+Chandoli,Fall,7
+Chandoli,Summer,
+Chandoli,Winter,3
+Chandoli,Fall,11
+Chandoli,Spring,4
+Chandoli,Summer,2
+Chandoli,Summer,7
+Chandoli,Summer,4
+Chandoli,Fall,14
+Chandoli,Winter,
+Chandoli,Spring,4
+Chandoli,Summer,1
+Chandoli,Fall,12
+Chandoli,Spring,28
+Chandoli,Spring,22
+Chandoli,Summer,21
+Chandoli,Winter,12
+Chandoli,Spring,17
